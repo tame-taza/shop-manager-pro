@@ -609,8 +609,8 @@ function applyPalette(p){
 }
 applyPalette(PALETTE);
 var T = {
-  en:{app_name:"Shop Sales Record", tagline:"Taza Technology", dashboard:"Dashboard", quick_sale:"Quick Sale", sales:"Sales", day_close:"Day Close", loans:"Cash Loans", grp_overview:"Overview", grp_sales:"Sales", grp_inventory:"Inventory", grp_finance:"Finance", grp_system:"System", invoice:"Invoice", credit:"Customer Credit", calendar:"Calendar", products:"Products", stock_purchase:"Stock Purchase", expenses:"Expenses", reports:"Reports", settings:"Settings", logout:"Log out"},
-  am:{app_name:"የሽያጭ መዝገብ", tagline:"ታዛ ቴክኖሎጂ", dashboard:"ዳሽቦርድ", quick_sale:"ፈጣን ሽያጭ", sales:"ሽያጮች", day_close:"የቀን መዝጊያ", loans:"የሱቅ ብድር", grp_overview:"አጠቃላይ", grp_sales:"ሽያጭ", grp_inventory:"ክምችት", grp_finance:"ፋይናንስ", grp_system:"ሲስተም", invoice:"ደረሰኝ", credit:"የደንበኛ ዱቤ", calendar:"የቀን መቁጠሪያ", products:"ምርቶች", stock_purchase:"የስቶክ ግዢ", expenses:"ወጪዎች", reports:"ሪፖርቶች", settings:"ቅንብሮች", logout:"ውጣ"}
+  en:{app_name:"Shop Sales Record", tagline:"Taza Technology", dashboard:"Dashboard", quick_sale:"Quick Sale", sales:"Sales", day_close:"Day Close", loans:"Cash Loans", balance:"Store Balance", grp_overview:"Overview", grp_sales:"Sales", grp_inventory:"Inventory", grp_finance:"Finance", grp_system:"System", invoice:"Invoice", credit:"Customer Credit", calendar:"Calendar", products:"Products", stock_purchase:"Stock Purchase", expenses:"Expenses", reports:"Reports", settings:"Settings", logout:"Log out"},
+  am:{app_name:"የሽያጭ መዝገብ", tagline:"ታዛ ቴክኖሎጂ", dashboard:"ዳሽቦርድ", quick_sale:"ፈጣን ሽያጭ", sales:"ሽያጮች", day_close:"የቀን መዝጊያ", loans:"የሱቅ ብድር", balance:"የሱቅ ሒሳብ", grp_overview:"አጠቃላይ", grp_sales:"ሽያጭ", grp_inventory:"ክምችት", grp_finance:"ፋይናንስ", grp_system:"ሲስተም", invoice:"ደረሰኝ", credit:"የደንበኛ ዱቤ", calendar:"የቀን መቁጠሪያ", products:"ምርቶች", stock_purchase:"የስቶክ ግዢ", expenses:"ወጪዎች", reports:"ሪፖርቶች", settings:"ቅንብሮች", logout:"ውጣ"}
 };
 function tr(k){ return (T[LANG]&&T[LANG][k]) || T.en[k] || k; }
 
@@ -670,7 +670,7 @@ var PHRASES = {
   "Credit sales":"የዱቤ ሽያጮች","Settled":"ተከፍሏል","Due soon":"በቅርቡ ይከፈላል","Open":"ክፍት","Collected in cash":"በጥሬ ገንዘብ የተሰበሰበ","Telebirr / Bank":"ቴሌብር / ባንክ",
   "Customer credit":"የደንበኛ ዱቤ","Cash & Collections":"ገንዘብ እና ስብሰባ","Performance":"አፈጻጸም","Targets":"ግቦች","Records":"መዝገቦች","A4 page":"A4 ወረቀት","80mm receipt":"80mm ደረሰኝ","58mm receipt":"58mm ደረሰኝ",
   "Pay full balance":"ሙሉ ቀሪውን ክፈል","Sales &amp; Profit Trend":"የሽያጭ እና ትርፍ አዝማሚያ","Users &amp; Roles":"ተጠቃሚዎች እና ሚናዎች","Paid by":"የተከፈለው በ","Receipt":"ደረሰኝ","Thank you! Come again.":"እናመሰግናለን! እንደገና ይምጡ።",
-  "Average sale":"አማካይ ሽያጭ","Items sold":"የተሸጡ እቃዎች","Cancel":"ተው","Cash Loans":"የሱቅ ብድር","Cash lent out":"የተበደረ ጥሬ ገንዘብ","Borrowers":"ተበዳሪዎች","Repaid this month":"በዚህ ወር የተመለሰ","Record cash loan":"የካሽ ብድር መዝግብ","Borrower name":"የተበዳሪ ስም","Amount lent (ETB)":"የተሰጠ መጠን (ETB)","Date taken":"የተወሰደበት ቀን","Expected repayment":"የሚመለስበት ቀን","Save loan":"ብድር አስቀምጥ","Repay":"ክፍያ መልስ","History":"ታሪክ","Record repayment":"ክፍያ መዝግብ","Repaid":"የተመለሰ","Loan":"ብድር","All loans":"ሁሉም ብድሮች","Cash loans out":"ያለ የካሽ ብድር","Date received":"የተቀበለበት ቀን","Paid by":"የተከፈለው በ","Repayments":"ክፍያዎች","PDF report":"የ PDF ሪፖርት","Stock purchase report":"የስቶክ ግዢ ሪፖርት","Download PDF":"PDF አውርድ","Purchases found":"የተገኙ ግዢዎች","Period":"ጊዜ","Daily":"ዕለታዊ","Weekly":"ሳምንታዊ","Monthly":"ወርሃዊ","Yearly":"ዓመታዊ","Custom":"የራስዎ ቀናት","Any day in the week":"በሳምንቱ ውስጥ ማንኛውም ቀን","Any day in the month":"በወሩ ውስጥ ማንኛውም ቀን","Any day in the year":"በዓመቱ ውስጥ ማንኛውም ቀን","Lock":"ቆልፍ","Lock now":"አሁን ቆልፍ","Screen locked":"ማያ ተቆልፏል","Enter your 4-digit PIN":"4 አሃዝ PIN ያስገቡ","Unlock with Password":"በይለፍ ቃል ክፈት","Use PIN instead":"በ PIN ክፈት","Enter your account password":"የመለያዎን የይለፍ ቃል ያስገቡ","Unlock":"ክፈት","Wrong PIN":"የተሳሳተ PIN","Screen lock (PIN)":"የማያ መቆለፊያ (PIN)","Screen lock":"የማያ መቆለፊያ","Set PIN":"PIN አስቀምጥ","Change PIN":"PIN ቀይር","Remove PIN":"PIN አስወግድ","Log out":"ውጣ","Full backup":"ሙሉ መጠባበቂያ","Download Full Backup (.json)":"ሙሉ መጠባበቂያ አውርድ (.json)","Restore from Backup (.json)":"ከመጠባበቂያ መልስ (.json)","Shortage":"ጉድለት","Overage":"ብልጫ","Balanced":"ሚዛን ተመጣጥኗል","Cash received":"የተቀበለ ጥሬ ገንዘብ","Count the cash drawer":"የገንዘብ መሳቢያ ቆጠራ","Opening float":"የመጀመሪያ ገንዘብ","Expected cash in drawer":"በመሳቢያ መኖር ያለበት ገንዘብ","Cash counted in the drawer (ETB)":"በመሳቢያ የተቆጠረ ገንዘብ (ETB)","Save close":"መዝጊያ አስቀምጥ","Update close":"መዝጊያ አዘምን","Print Z-Report":"Z-Report አትም","Previous closings":"ያለፉ መዝጊያዎች","Enter the counted cash":"የተቆጠረውን ገንዘብ ያስገቡ","Remind":"አስታውስ","Send reminder":"ማስታወሻ ላክ","Telegram":"ቴሌግራም","Sale recorded":"ሽያጭ ተመዝግቧል","Print receipt":"ደረሰኝ አትም","Done":"ጨርስ","Show receipt after saving":"ከመዘገብ በኋላ ደረሰኝ አሳይ","Receipt":"ደረሰኝ","Time":"ሰዓት","Paid now":"አሁን የተከፈለ","BALANCE DUE":"ቀሪ ዕዳ","Expiry date":"የማብቂያ ቀን","Expiry":"ማብቂያ","Expired":"ጊዜው አልፏል","Already expired":"ጊዜያቸው አልፏል","Expiring within 30 days":"በ30 ቀናት ውስጥ የሚያልቁ","Expiring within 60 days":"በ60 ቀናት ውስጥ የሚያልቁ","sell or discount them first":"በቅድሚያ ይሽጡ ወይም ቅናሽ ያድርጉ","Discount (ETB)":"ቅናሽ (ETB)","Discount":"ቅናሽ","Subtotal":"ንዑስ ድምር","Discounts given":"የተሰጡ ቅናሾች","Price reductions in this period":"በዚህ ጊዜ የተሰጡ ቅናሾች","Total for this batch":"የጅምላው ጠቅላላ","Close":"ዝጋ","Add expense":"ወጪ ጨምር","Stock bought this month":"በዚህ ወር የተገዛ ስቶክ","Expenses this month":"የዚህ ወር ወጪ","Entries":"ግቤቶች","Sales made":"የተደረጉ ሽያጮች",
+  "Average sale":"አማካይ ሽያጭ","Items sold":"የተሸጡ እቃዎች","Cancel":"ተው","Store Balance":"የሱቅ ሒሳብ","Taken by owner":"ባለቤቱ የወሰደው","Capital added":"የተጨመረ ካፒታል","Match the Store Balance to your real money":"የሱቅ ሒሳቡን ከእውነተኛ ገንዘብህ ጋር አመሳክር","Cash in hand (ETB)":"በእጅ ያለ ጥሬ ገንዘብ (ETB)","Store Balance in the app":"በ app ላይ ያለ የሱቅ ሒሳብ","You really have":"በእውነት ያለህ","Adjust Store Balance":"የሱቅ ሒሳብ አስተካክል","Owner withdrawal / capital added":"ለራሴ የወሰድኩት / ካፒታል ጨመርኩ","Owner withdrawal":"ለራሴ የወሰድኩት","Balance adjustment":"የሒሳብ ማስተካከያ","Balance entries":"የሒሳብ ግቤቶች","Enter what you counted":"የቆጠርከውን አስገባ","Matches — no adjustment needed":"ተመሳሳይ ነው — ማስተካከያ አያስፈልግም","Adjust balance":"ሒሳቡን አስተካክል","Cash Loans":"የሱቅ ብድር","Cash lent out":"የተበደረ ጥሬ ገንዘብ","Borrowers":"ተበዳሪዎች","Repaid this month":"በዚህ ወር የተመለሰ","Record cash loan":"የካሽ ብድር መዝግብ","Borrower name":"የተበዳሪ ስም","Amount lent (ETB)":"የተሰጠ መጠን (ETB)","Date taken":"የተወሰደበት ቀን","Expected repayment":"የሚመለስበት ቀን","Save loan":"ብድር አስቀምጥ","Repay":"ክፍያ መልስ","History":"ታሪክ","Record repayment":"ክፍያ መዝግብ","Repaid":"የተመለሰ","Loan":"ብድር","All loans":"ሁሉም ብድሮች","Cash loans out":"ያለ የካሽ ብድር","Date received":"የተቀበለበት ቀን","Paid by":"የተከፈለው በ","Repayments":"ክፍያዎች","PDF report":"የ PDF ሪፖርት","Stock purchase report":"የስቶክ ግዢ ሪፖርት","Download PDF":"PDF አውርድ","Purchases found":"የተገኙ ግዢዎች","Period":"ጊዜ","Daily":"ዕለታዊ","Weekly":"ሳምንታዊ","Monthly":"ወርሃዊ","Yearly":"ዓመታዊ","Custom":"የራስዎ ቀናት","Any day in the week":"በሳምንቱ ውስጥ ማንኛውም ቀን","Any day in the month":"በወሩ ውስጥ ማንኛውም ቀን","Any day in the year":"በዓመቱ ውስጥ ማንኛውም ቀን","Lock":"ቆልፍ","Lock now":"አሁን ቆልፍ","Screen locked":"ማያ ተቆልፏል","Enter your 4-digit PIN":"4 አሃዝ PIN ያስገቡ","Unlock with Password":"በይለፍ ቃል ክፈት","Use PIN instead":"በ PIN ክፈት","Enter your account password":"የመለያዎን የይለፍ ቃል ያስገቡ","Unlock":"ክፈት","Wrong PIN":"የተሳሳተ PIN","Screen lock (PIN)":"የማያ መቆለፊያ (PIN)","Screen lock":"የማያ መቆለፊያ","Set PIN":"PIN አስቀምጥ","Change PIN":"PIN ቀይር","Remove PIN":"PIN አስወግድ","Log out":"ውጣ","Full backup":"ሙሉ መጠባበቂያ","Download Full Backup (.json)":"ሙሉ መጠባበቂያ አውርድ (.json)","Restore from Backup (.json)":"ከመጠባበቂያ መልስ (.json)","Shortage":"ጉድለት","Overage":"ብልጫ","Balanced":"ሚዛን ተመጣጥኗል","Cash received":"የተቀበለ ጥሬ ገንዘብ","Count the cash drawer":"የገንዘብ መሳቢያ ቆጠራ","Opening float":"የመጀመሪያ ገንዘብ","Expected cash in drawer":"በመሳቢያ መኖር ያለበት ገንዘብ","Cash counted in the drawer (ETB)":"በመሳቢያ የተቆጠረ ገንዘብ (ETB)","Save close":"መዝጊያ አስቀምጥ","Update close":"መዝጊያ አዘምን","Print Z-Report":"Z-Report አትም","Previous closings":"ያለፉ መዝጊያዎች","Enter the counted cash":"የተቆጠረውን ገንዘብ ያስገቡ","Remind":"አስታውስ","Send reminder":"ማስታወሻ ላክ","Telegram":"ቴሌግራም","Sale recorded":"ሽያጭ ተመዝግቧል","Print receipt":"ደረሰኝ አትም","Done":"ጨርስ","Show receipt after saving":"ከመዘገብ በኋላ ደረሰኝ አሳይ","Receipt":"ደረሰኝ","Time":"ሰዓት","Paid now":"አሁን የተከፈለ","BALANCE DUE":"ቀሪ ዕዳ","Expiry date":"የማብቂያ ቀን","Expiry":"ማብቂያ","Expired":"ጊዜው አልፏል","Already expired":"ጊዜያቸው አልፏል","Expiring within 30 days":"በ30 ቀናት ውስጥ የሚያልቁ","Expiring within 60 days":"በ60 ቀናት ውስጥ የሚያልቁ","sell or discount them first":"በቅድሚያ ይሽጡ ወይም ቅናሽ ያድርጉ","Discount (ETB)":"ቅናሽ (ETB)","Discount":"ቅናሽ","Subtotal":"ንዑስ ድምር","Discounts given":"የተሰጡ ቅናሾች","Price reductions in this period":"በዚህ ጊዜ የተሰጡ ቅናሾች","Total for this batch":"የጅምላው ጠቅላላ","Close":"ዝጋ","Add expense":"ወጪ ጨምር","Stock bought this month":"በዚህ ወር የተገዛ ስቶክ","Expenses this month":"የዚህ ወር ወጪ","Entries":"ግቤቶች","Sales made":"የተደረጉ ሽያጮች",
   "Collected this month":"በዚህ ወር የተሰበሰበ","Sales today":"የዛሬ ሽያጭ","Sales this week":"የዚህ ሳምንት ሽያጭ","Sales this month":"የዚህ ወር ሽያጭ","Sales this year":"የዚህ ዓመት ሽያጭ","Profit":"ትርፍ","Cash balance":"የሱቅ ገንዘብ",
   "New sale":"አዲስ ሽያጭ","Stock in":"ስቶክ ግቤት","Expense":"ወጪ","Money received":"የተሰበሰበ ገንዘብ","Customers owe you":"ደንበኞች ያለባቸው","More details":"ተጨማሪ ዝርዝሮች",
   "Margins, collections, records and tips":"ትርፍ መጠን፣ ስብሰባ፣ መዝገቦች እና ምክሮች","View":"ይመልከቱ","App":"መተግበሪያ","Your profile and sign out":"መገለጫዎ እና መውጫ","Change your password":"የይለፍ ቃልዎን ይቀይሩ","Address and phone on receipts":"በደረሰኝ ላይ የሚታይ አድራሻና ስልክ",
@@ -1084,7 +1084,7 @@ function canDelete(){ return myRole()==='ceo' || myRole()==='manager'; }
    financial (dashboard, reports, stock, expenses, balances) stays CEO/Manager. */
 function allowedViewsForRole(){
   if(myRole()==='sales') return ['quickSale','sales','settings'];
-  return ['dashboard','quickSale','sales','invoice','credit','calendar','products','stockPurchase','expenses','reports','dayClose','loans','settings'];
+  return ['dashboard','quickSale','sales','invoice','credit','calendar','products','stockPurchase','expenses','reports','dayClose','loans','balance','settings'];
 }
 function defaultViewForRole(){ return myRole()==='sales' ? 'quickSale' : 'dashboard'; }
 
@@ -1136,6 +1136,7 @@ function subscribeAll(uidStr){
     listen('backupSavings', base.collection('backupSavings'));
     listen('dayCloses', base.collection('dayCloses'));
     listen('cashLoans', base.collection('cashLoans'));
+    listen('balanceEntries', base.collection('balanceEntries'));
     listen('branches', base.collection('branches'));
     listen('staff', base.collection('staff'));
   }
@@ -1192,6 +1193,7 @@ var STATE = {
   settingsOpen:'',
   dashMore:false,
   spReport:null,
+  balanceCount:null,
   loanFilter:'open',
   _renderPending:false,
   formOpen:'', _inInput:false, _liveRender:false,
@@ -1617,7 +1619,20 @@ function currentStoreBalance(){
   var allSales = round2(STATE.data.sales.reduce(function(a,s){ return a+saleCollected(s); },0));
   var allStock = sumBy(STATE.data.stockPurchases, 'totalCost');
   var allExp = sumBy(STATE.data.expenses, 'amount');
-  return round2(allSales - allStock - allExp + loanFlowAll());
+  return round2(allSales - allStock - allExp + loanFlowAll() + balanceEntriesTotal());
+}
+/* ---- balance entries: adjustments, owner withdrawals, capital added. They move the Store Balance but never touch profit. ---- */
+var BAL_TYPES = {adjustment:'Balance adjustment', withdrawal:'Owner withdrawal', capital:'Capital added'};
+function balanceEntriesTotal(){ return round2((STATE.data.balanceEntries||[]).reduce(function(a,e){ return a+(e.amount||0); },0)); }
+function balanceEntriesInRange(from,to){ return round2((STATE.data.balanceEntries||[]).filter(function(e){ return e.date>=from && e.date<=to; }).reduce(function(a,e){ return a+(e.amount||0); },0)); }
+/* money physically taken from / put into the cash drawer on a day (adjustments are bookkeeping, not drawer movements) */
+function drawerMovesOnDay(date){
+  var out = 0, inn = 0;
+  (STATE.data.balanceEntries||[]).forEach(function(e){
+    if(e.date!==date || (e.method||'cash')!=='cash') return;
+    if(e.type==='withdrawal') out += Math.abs(e.amount||0); else if(e.type==='capital') inn += Math.abs(e.amount||0);
+  });
+  return {out:round2(out), inn:round2(inn)};
 }
 /* ---- cash loans: money lent out of the shop's cash ---- */
 function loanBalance(l){ return Math.max(0, round2((l.amount||0)-(l.repaid||0))); }
@@ -1639,7 +1654,7 @@ function cashDeltaForRange(fromStr, toStr){
   var sales = cashCollectedInRange(fromStr,toStr);
   var stock = sumBy(stockPurchasesInRange(fromStr,toStr), 'totalCost');
   var exp = sumBy(expensesInRange(fromStr,toStr), 'amount');
-  return round2(sales - stock - exp - loansGivenInRange(fromStr,toStr) + loanRepaidInRange(fromStr,toStr,false));
+  return round2(sales - stock - exp - loansGivenInRange(fromStr,toStr) + loanRepaidInRange(fromStr,toStr,false) + balanceEntriesInRange(fromStr,toStr));
 }
 
 function topDay(metric){
@@ -1769,9 +1784,10 @@ var NAV = [
   {id:'reports', grp:'finance', icon:'chart', label:'reports'},
   {id:'dayClose', grp:'finance', icon:'dollar', label:'day_close'},
   {id:'loans', grp:'finance', icon:'users', label:'loans'},
+  {id:'balance', grp:'finance', icon:'dollar', label:'balance'},
   {id:'settings', grp:'system', icon:'gear', label:'settings'}
 ];
-var VIEW_TITLES = {dashboard:'Dashboard',quickSale:'Quick Add Sale',sales:'Sales Record',invoice:'Invoice Maker',credit:'Customer Credit',calendar:'Sales Calendar',products:'Products',stockPurchase:'Stock Purchase',expenses:'Expenses',reports:'Reports',dayClose:'End-of-Day Cash Drawer',loans:'Cash Loans',settings:'Settings'};
+var VIEW_TITLES = {dashboard:'Dashboard',quickSale:'Quick Add Sale',sales:'Sales Record',invoice:'Invoice Maker',credit:'Customer Credit',calendar:'Sales Calendar',products:'Products',stockPurchase:'Stock Purchase',expenses:'Expenses',reports:'Reports',dayClose:'End-of-Day Cash Drawer',loans:'Cash Loans',balance:'Store Balance',settings:'Settings'};
 
 function navIcon(name){
   var paths = {
@@ -1865,6 +1881,7 @@ function renderView(){
     case 'credit': return renderCredit();
     case 'dayClose': return renderDayClose();
     case 'loans': return renderLoans();
+    case 'balance': return renderBalance();
     case 'calendar': return renderCalendar();
     case 'products': return renderProducts();
     case 'stockPurchase': return renderStockPurchase();
@@ -2308,6 +2325,7 @@ function dayCloseFigures(date){
   });
   f.cashExpenses = (STATE.data.expenses||[]).filter(function(e){ return e.date===date; }).reduce(function(a,e){ return a+(e.amount||0); },0);
   f.loansGiven = loansGivenInRange(date,date);
+  var dm = drawerMovesOnDay(date); f.ownerWithdrawalsCash = dm.out; f.capitalCash = dm.inn;
   f.loanRepaymentsCash = loanRepaidInRange(date,date,true);
   Object.keys(f).forEach(function(k){ if(k!=='salesCount') f[k] = round2(f[k]); });
   f.digital = round2(f.telebirr + f.cbe + f.bank);
@@ -2316,7 +2334,7 @@ function dayCloseFigures(date){
 function dayCloseRecord(date, inp){
   var f = dayCloseFigures(date);
   var fl = round2(parseFloat(inp.float)||0), out = round2(parseFloat(inp.out)||0);
-  var expected = round2(fl + f.cashSales + f.cashCreditPayments + f.loanRepaymentsCash - f.cashExpenses - f.loansGiven - out);
+  var expected = round2(fl + f.cashSales + f.cashCreditPayments + f.loanRepaymentsCash + f.capitalCash - f.cashExpenses - f.loansGiven - f.ownerWithdrawalsCash - out);
   var hasCount = !(inp.counted===''||inp.counted===null||inp.counted===undefined) && !isNaN(parseFloat(inp.counted));
   var counted = hasCount ? round2(parseFloat(inp.counted)) : null;
   return Object.assign({}, f, {date:date, openingFloat:fl, otherOut:out, expectedCash:expected, countedCash:counted,
@@ -2348,6 +2366,7 @@ function zReportHtml(z){
       line('Opening float', fmtETB(z.openingFloat))+line('+ Cash sales', fmtETB(z.cashSales))+line('+ Cash credit payments', fmtETB(z.cashCreditPayments))+
       line('− Cash expenses', fmtETB(z.cashExpenses))+
       (z.loansGiven ? line('− Cash loans given out', fmtETB(z.loansGiven)) : '')+(z.loanRepaymentsCash ? line('+ Cash loan repayments', fmtETB(z.loanRepaymentsCash)) : '')+
+      (z.ownerWithdrawalsCash ? line('− Owner withdrawals', fmtETB(z.ownerWithdrawalsCash)) : '')+(z.capitalCash ? line('+ Capital added', fmtETB(z.capitalCash)) : '')+
       line('− Other cash taken out', fmtETB(z.otherOut))+
       line('<b>Expected cash</b>', '<b>'+fmtETB(z.expectedCash)+'</b>', 'z-strong')+
       line('<b>Counted cash</b>', '<b>'+(z.countedCash===null||z.countedCash===undefined?'—':fmtETB(z.countedCash))+'</b>', 'z-strong')+
@@ -2371,7 +2390,7 @@ function renderDayClose(){
   var cashIn = round2(z.cashSales + z.cashCreditPayments);
   var hero = heroCard('Cash received', fmtETB(cashIn), [['Cash expenses', fmtETB(z.cashExpenses)], ['Total sales', fmtETB(z.totalSales)]],
     {note: z.salesCount+' sale'+(z.salesCount!==1?'s':'')+' on '+fmtDateLong(date)});
-  var net = round2(z.cashSales + z.cashCreditPayments + z.loanRepaymentsCash - z.cashExpenses - z.loansGiven);
+  var net = round2(z.cashSales + z.cashCreditPayments + z.loanRepaymentsCash + z.capitalCash - z.cashExpenses - z.loansGiven - z.ownerWithdrawalsCash);
   var form = '<div class="card" style="margin-bottom:14px;"><h3 style="margin-bottom:10px;">'+uiIcon('dollar','icon-sm')+' Count the cash drawer</h3>'+
     '<label>Date</label><input type="date" id="dcDate" value="'+esc(date)+'" max="'+todayStr()+'">'+
     '<form id="dayCloseForm" data-net="'+net+'">'+
@@ -2382,6 +2401,8 @@ function renderDayClose(){
       '<div class="list-item"><span>− Cash expenses</span><b>'+fmtETB(z.cashExpenses)+'</b></div>'+
       (z.loansGiven ? '<div class="list-item"><span>− Cash loans given out</span><b>'+fmtETB(z.loansGiven)+'</b></div>' : '')+
       (z.loanRepaymentsCash ? '<div class="list-item"><span>+ Cash loan repayments</span><b>'+fmtETB(z.loanRepaymentsCash)+'</b></div>' : '')+
+      (z.ownerWithdrawalsCash ? '<div class="list-item"><span>− Owner withdrawals</span><b>'+fmtETB(z.ownerWithdrawalsCash)+'</b></div>' : '')+
+      (z.capitalCash ? '<div class="list-item"><span>+ Capital added</span><b>'+fmtETB(z.capitalCash)+'</b></div>' : '')+
       '<label>Other cash taken out <span class="field-note" style="display:inline;margin:0;">(optional — e.g. stock bought with drawer cash)</span></label>'+
       '<input type="number" id="dcOut" min="0" step="0.01" inputmode="decimal" value="'+esc(dr.out)+'" placeholder="0">'+
       '<div class="list-item" style="border-top:2px solid var(--border);"><span><b>Expected cash in drawer</b></span><b id="dcExpected">'+fmtETB(z.expectedCash)+'</b></div>'+
@@ -2427,6 +2448,90 @@ async function onSaveDayClose(ev){
   }catch(err){ showActionError(err); }
 }
 
+
+
+/* ---------------- STORE BALANCE: ADJUSTMENT, OWNER WITHDRAWAL, CAPITAL ---------------- */
+function renderBalance(){
+  var entries = (STATE.data.balanceEntries||[]).slice().sort(function(a,b){ return (b.date||'').localeCompare(a.date||'') || (b.createdAt||'').localeCompare(a.createdAt||''); });
+  var bal = currentStoreBalance();
+  var sumType = function(t){ return round2(entries.filter(function(e){ return e.type===t; }).reduce(function(a,e){ return a+Math.abs(e.amount||0); },0)); };
+  var hero = heroCard('Store Balance', fmtETB(bal), [['Taken by owner', fmtETB(sumType('withdrawal'))], ['Capital added', fmtETB(sumType('capital'))]],
+    {note:'Money you should have in hand and in Telebirr/bank: everything received − stock bought − expenses − cash lent out.'});
+  var ceo = isCeo();
+  var rc = STATE.balanceCount || (STATE.balanceCount = {cash:'', digital:'', note:''});
+  var recon = ceo ? ('<div class="card" style="margin-bottom:14px;"><h3 style="margin-bottom:6px;">'+uiIcon('check','icon-sm')+' Match the Store Balance to your real money</h3>'+
+    '<p class="muted" style="margin-bottom:8px;">Use this when the balance above is not what you really have — for example because you started recording after the shop was already running. Count everything you own in the shop, then save one adjustment.</p>'+
+    '<form id="reconcileForm" data-app="'+bal+'">'+
+      '<label>Cash in hand (ETB)</label><input type="number" id="rcCash" min="0" step="0.01" inputmode="decimal" value="'+esc(rc.cash)+'" placeholder="Count the notes and coins" required>'+
+      '<label>In Telebirr / CBE / bank (ETB) <span class="field-note" style="display:inline;margin:0;">(all digital money together)</span></label>'+
+      '<input type="number" id="rcDigital" min="0" step="0.01" inputmode="decimal" value="'+esc(rc.digital)+'" placeholder="0">'+
+      '<div class="list-item"><span>Store Balance in the app</span><b>'+fmtETB(bal)+'</b></div>'+
+      '<div class="list-item"><span>You really have</span><b id="rcTotal">—</b></div>'+
+      '<div class="dc-diff" id="rcDiff"><span class="muted">Enter what you counted</span></div>'+
+      '<label>Note <span class="field-note" style="display:inline;margin:0;">(optional)</span></label><input type="text" id="rcNote" value="'+esc(rc.note)+'" placeholder="e.g. Opening balance when I started the app">'+
+      '<button type="submit" class="btn btn-block" id="rcBtn" style="margin-top:14px;" disabled>Adjust Store Balance</button>'+
+      '<p class="field-note">This changes only the Store Balance. Your sales, expenses and profit stay exactly as they are.</p>'+
+    '</form></div>') : '';
+  var open = STATE.formOpen==='balmove';
+  var toggle = ceo ? '<button type="button" class="btn btn-outline btn-block add-toggle" data-act="toggle-form" data-form="balmove">'+(open ? 'Close' : (uiIcon('plus','icon-sm')+' Owner withdrawal / capital added'))+'</button>' : '';
+  var methodOpts = Object.keys(PAY_METHODS).map(function(k){ return '<option value="'+k+'">'+PAY_METHODS[k]+'</option>'; }).join('');
+  var form = (ceo && open) ? ('<div class="card" style="margin-bottom:14px;"><h3 style="margin-bottom:10px;">Owner withdrawal / capital added</h3>'+
+    '<form id="balMoveForm">'+
+      '<label>What happened</label><select name="type"><option value="withdrawal">I took money out for myself (owner withdrawal)</option><option value="capital">I put money into the shop (capital added)</option></select>'+
+      '<label>Amount (ETB)</label><input type="number" name="amount" min="0.01" step="0.01" inputmode="decimal" required>'+
+      '<div class="form-row"><div><label>Date</label><input type="date" name="date" value="'+todayStr()+'" max="'+todayStr()+'" required></div>'+
+      '<div><label>Money was</label><select name="method">'+methodOpts+'</select></div></div>'+
+      '<label>Note <span class="field-note" style="display:inline;margin:0;">(optional)</span></label><input type="text" name="note" placeholder="e.g. school fees">'+
+      '<button type="submit" class="btn btn-block" style="margin-top:16px;">'+uiIcon('check','icon-sm')+' Save</button>'+
+      '<p class="field-note">This is not an expense, so it does not reduce your profit. It only changes the Store Balance.</p>'+
+    '</form></div>') : '';
+  var rows = entries.map(function(e){
+    var plus = (e.amount||0) >= 0;
+    var pill = e.type==='withdrawal' ? 'pill-amber' : (e.type==='capital' ? 'pill-green' : 'pill-blue');
+    return '<tr><td>'+fmtDateLong(e.date)+'</td><td><span class="pill '+pill+'">'+esc(BAL_TYPES[e.type]||e.type)+'</span></td>'+
+      '<td><b style="color:'+(plus?'var(--success)':'var(--red)')+';">'+(plus?'+':'−')+fmtETB(Math.abs(e.amount||0))+'</b></td>'+
+      '<td>'+(e.method?esc(payLabel(e.method)):'—')+'</td><td>'+esc(e.note||'—')+'</td>'+
+      '<td>'+(ceo?'<div class="row-actions"><button class="btn btn-danger btn-sm" data-act="delete-balance-entry" data-id="'+e.id+'">Delete</button></div>':'')+'</td></tr>';
+  }).join('');
+  var history = '<div class="card"><h3 style="margin-bottom:10px;">Balance entries</h3>'+
+    (entries.length ? '<div class="table-wrap" style="border:none;"><table style="min-width:0;"><thead><tr><th>Date</th><th>Type</th><th>Amount</th><th>Money</th><th>Note</th><th></th></tr></thead><tbody>'+rows+'</tbody></table></div>' : '<div class="muted">No entries yet.</div>')+'</div>';
+  return hero + recon + toggle + form + history + (ceo ? '' : '<p class="field-note" style="margin-top:10px;">Only the CEO account can add or remove balance entries.</p>');
+}
+async function onBalMove(ev){
+  ev.preventDefault();
+  var fd = new FormData(ev.target);
+  var type = fd.get('type')==='capital' ? 'capital' : 'withdrawal';
+  var amount = round2(parseFloat(fd.get('amount'))||0);
+  if(!(amount>0)){ alert('Enter an amount greater than 0.'); return; }
+  var btn = ev.target.querySelector('button[type=submit]'); if(btn) btn.disabled = true;
+  try{
+    await shopRef().collection('balanceEntries').add({type:type, kind:type, amount:(type==='capital'?amount:-amount), date:fd.get('date')||todayStr(),
+      method:fd.get('method')||'cash', note:(fd.get('note')||'').trim(), createdBy:STATE.session.userId, createdAt:new Date().toISOString()});
+    STATE.formOpen = ''; render();
+    toast((type==='capital'?'Capital added: ':'Owner withdrawal: ')+fmtETB(amount)+' — Store Balance updated.','success');
+  }catch(err){ showActionError(err); if(btn) btn.disabled = false; }
+}
+async function onReconcile(ev){
+  ev.preventDefault();
+  var cash = parseFloat(document.getElementById('rcCash').value), dig = parseFloat(document.getElementById('rcDigital').value);
+  if(isNaN(cash) || cash<0){ alert('Enter the cash you have in hand.'); return; }
+  if(isNaN(dig)) dig = 0;
+  var counted = round2(cash + dig), app = currentStoreBalance(), diff = round2(counted - app);
+  if(diff===0){ toast('The Store Balance already matches your real money.','info'); return; }
+  var userNote = (document.getElementById('rcNote').value||'').trim();
+  var ok = await askConfirm({title:'Adjust the Store Balance by '+(diff>0?'+':'−')+fmtETB(Math.abs(diff))+'?', confirmText:'Adjust balance',
+    details:['The app shows '+fmtETB(app)+'; you counted '+fmtETB(counted)+' (cash '+fmtETB(cash)+' + digital '+fmtETB(dig)+').',
+      'One adjustment entry of '+(diff>0?'+':'−')+fmtETB(Math.abs(diff))+' is saved with today\'s date.',
+      'Your profit, sales and expenses do not change.']});
+  if(!ok) return;
+  try{
+    await shopRef().collection('balanceEntries').add({type:'adjustment', kind:'adjustment', amount:diff, date:todayStr(), method:'',
+      note:('Counted: cash '+fmtETB(cash)+' + digital '+fmtETB(dig)+' (app showed '+fmtETB(app)+')'+(userNote?' — '+userNote:'')),
+      createdBy:STATE.session.userId, createdAt:new Date().toISOString()});
+    STATE.balanceCount = null; render();
+    toast('Store Balance adjusted to '+fmtETB(counted)+'.','success');
+  }catch(err){ showActionError(err); }
+}
 
 /* ---------------- CASH LOANS ---------------- */
 async function repayLoan(id, amount, dateStr, method){
@@ -2883,7 +2988,7 @@ function renderInvoicePreview(inv){
 }
 
 /* ---------------- FULL BACKUP & RESTORE ---------------- */
-var BACKUP_COLLECTIONS = ['products','sales','stockPurchases','expenses','invoices','backupSavings','branches','dayCloses','cashLoans','txIds'];
+var BACKUP_COLLECTIONS = ['products','sales','stockPurchases','expenses','invoices','backupSavings','branches','dayCloses','cashLoans','balanceEntries','txIds'];
 var BACKUP_PROFILE_FIELDS = ['shopName','shopAddress','shopPhone','dailyGoal','weeklyGoal','monthlyGoal','yearlyGoal','weeklyStockBudget','monthlyStockBudget','backupSavingEnabled','colorPalette'];
 
 async function buildBackup(){
@@ -2976,7 +3081,7 @@ function onRestoreFile(ev){
     try{ obj = JSON.parse(String(reader.result)); }catch(e){ alert('That file is not a valid backup (it could not be read as JSON).'); return; }
     var v = validateBackup(obj);
     if(!v.ok){ alert(v.error); return; }
-    var labels = {products:'products', sales:'sales', stockPurchases:'stock purchases', expenses:'expenses', invoices:'invoices', backupSavings:'saving entries', branches:'branches', dayCloses:'day closings', cashLoans:'cash loans', txIds:'transaction IDs'};
+    var labels = {products:'products', sales:'sales', stockPurchases:'stock purchases', expenses:'expenses', invoices:'invoices', backupSavings:'saving entries', branches:'branches', dayCloses:'day closings', cashLoans:'cash loans', balanceEntries:'balance entries', txIds:'transaction IDs'};
     askConfirm({
       title:'Restore this backup?', confirmText:'Restore',
       details:[ 'Backup made on '+(obj.exportedAt?fmtDateLong(String(obj.exportedAt).slice(0,10)):'an unknown date')+' — '+v.total+' records.' ]
@@ -3991,15 +4096,7 @@ function bindEvents(){
     REPORT_CHART.destroy(); REPORT_CHART = null;
   }
 
-  app.querySelectorAll('[data-nav]').forEach(function(el){
-    el.addEventListener('click', function(){ STATE.view = el.getAttribute('data-nav'); STATE.sidebarOpen=false; STATE.settingsOpen=''; STATE.formOpen=''; render(); });
-  });
-  app.querySelectorAll('[data-act]').forEach(function(el){
-    el.addEventListener('click', function(ev){
-      var act = el.getAttribute('data-act');
-      handleAction(act, el, ev);
-    });
-  });
+  bindActionsIn(app);
   var modalEl = app.querySelector('.modal');
   if(modalEl) modalEl.addEventListener('click', function(ev){ ev.stopPropagation(); });
 
@@ -4147,6 +4244,27 @@ function bindEvents(){
     });
   });
 
+  var balMoveF = document.getElementById('balMoveForm'); if(balMoveF) balMoveF.addEventListener('submit', onBalMove);
+  var rcForm = document.getElementById('reconcileForm');
+  if(rcForm){
+    rcForm.addEventListener('submit', onReconcile);
+    var rcApp = parseFloat(rcForm.getAttribute('data-app'))||0;
+    var rcRefresh = function(){
+      var c = STATE.balanceCount;
+      c.cash = document.getElementById('rcCash').value; c.digital = document.getElementById('rcDigital').value; c.note = document.getElementById('rcNote').value;
+      var has = c.cash!=='' && !isNaN(parseFloat(c.cash));
+      var counted = round2((parseFloat(c.cash)||0) + (parseFloat(c.digital)||0));
+      var diff = round2(counted - rcApp);
+      document.getElementById('rcTotal').textContent = has ? fmtETB(counted) : '—';
+      var d = document.getElementById('rcDiff'), btn = document.getElementById('rcBtn');
+      if(!has){ d.innerHTML = translateUI('<span class="muted">Enter what you counted</span>'); btn.disabled = true; btn.textContent = translateUI('Adjust Store Balance'); return; }
+      if(diff===0){ d.innerHTML = translateUI('<span class="pill pill-blue">Matches — no adjustment needed</span>'); btn.disabled = true; btn.textContent = translateUI('Adjust Store Balance'); return; }
+      d.innerHTML = translateUI(diff<0 ? ('<span class="pill pill-red">App shows '+fmtETB(-diff)+' too much</span>') : ('<span class="pill pill-green">App shows '+fmtETB(diff)+' too little</span>'));
+      btn.disabled = false; btn.textContent = translateUI('Adjust Store Balance')+' ('+(diff>0?'+':'−')+fmtETB(Math.abs(diff))+')';
+    };
+    ['rcCash','rcDigital','rcNote'].forEach(function(id){ document.getElementById(id).addEventListener('input', rcRefresh); });
+    rcRefresh();
+  }
   var loanF = document.getElementById('loanForm'); if(loanF) loanF.addEventListener('submit', onAddLoan);
   var loanRepF = document.getElementById('loanRepayForm'); if(loanRepF) loanRepF.addEventListener('submit', onLoanRepay);
   var spRepForm = document.getElementById('stockReportForm');
@@ -4272,6 +4390,18 @@ document.addEventListener('input', function(){ STATE._inInput = true; }, true);
 document.addEventListener('input', function(){ STATE._inInput = false; }, false);
 /* Typing must never replace the box you are typing in (phone keyboards — especially Amharic — lose their place
    when that happens and the cursor jumps). So typing only updates the parts that depend on it. */
+/* Every menu item and button is wired up here. It is also run on any part of the screen that is refreshed
+   on its own (search results, lists) — otherwise the new buttons would look right but do nothing when tapped. */
+function bindActionsIn(scope){
+  scope.querySelectorAll('[data-nav]').forEach(function(el){
+    if(el.__navBound) return; el.__navBound = true;
+    el.addEventListener('click', function(){ STATE.view = el.getAttribute('data-nav'); STATE.sidebarOpen=false; STATE.settingsOpen=''; STATE.formOpen=''; render(); });
+  });
+  scope.querySelectorAll('[data-act]').forEach(function(el){
+    if(el.__actBound) return; el.__actBound = true;
+    el.addEventListener('click', function(ev){ handleAction(el.getAttribute('data-act'), el, ev); });
+  });
+}
 function bindBulkTx(){
   var el = document.getElementById('bulkSaleTx');
   if(el && !el.__txBound){ el.__txBound = true; el.addEventListener('input', function(){ STATE.bulkSaleDraft.txId = el.value; }); }
@@ -4281,7 +4411,7 @@ function refreshRegions(ids, structural){
   tpl.innerHTML = translateUI(renderView());
   ids.forEach(function(id){
     var fresh = tpl.querySelector('#'+id), cur = document.getElementById(id);
-    if(fresh && cur && cur.innerHTML !== fresh.innerHTML) cur.innerHTML = fresh.innerHTML;
+    if(fresh && cur && cur.innerHTML !== fresh.innerHTML){ cur.innerHTML = fresh.innerHTML; bindActionsIn(cur); }
   });
   /* if a field has to appear or disappear, redraw once (the focus is restored as a fallback) */
   var must = (structural||[]).some(function(id){ return !!document.getElementById(id) !== !!tpl.querySelector('#'+id); });
@@ -4537,6 +4667,14 @@ function handleAction(act, el, ev){
     if(!STATE.bulkStockDraft.rows.length) STATE.bulkStockDraft.rows.push({name:'',qty:1,unitCost:0});
     render(); return;
   }
+  if(act==='delete-balance-entry'){
+    var beId = el.getAttribute('data-id');
+    var be = (STATE.data.balanceEntries||[]).find(function(x){ return x.id===beId; });
+    askConfirm({title:'Delete this '+(be?(BAL_TYPES[be.type]||'entry').toLowerCase():'entry')+(be?(' of '+fmtETB(Math.abs(be.amount||0))):'')+'?', confirmText:'Delete entry',
+      details: be ? ['Your Store Balance goes '+((be.amount||0)>=0?'down':'up')+' by '+fmtETB(Math.abs(be.amount||0))+'.','Your profit does not change.'] : []
+    }).then(function(ok){ if(ok) shopRef().collection('balanceEntries').doc(beId).delete().then(function(){ toast('Entry deleted.','success'); }).catch(showActionError); });
+    return;
+  }
   if(act==='loan-filter'){ STATE.loanFilter = el.getAttribute('data-filter'); render(); return; }
   if(act==='loan-open'){ STATE.modal = {type:'loanRepay', data:{id:el.getAttribute('data-id')}}; render(); return; }
   if(act==='fill-loan-full'){ var la = document.getElementById('lrAmount'); if(la) la.value = el.getAttribute('data-amount'); return; }
@@ -4584,7 +4722,7 @@ function handleAction(act, el, ev){
     if(rs){ STATE.modal = {type:'saleReceipt', data:{sales:[rs]}}; render(); }
     return;
   }
-  if(act==='toggle-form'){ var fm = el.getAttribute('data-form'); STATE.formOpen = (STATE.formOpen===fm) ? '' : fm; render(); if(STATE.formOpen){ setTimeout(function(){ var f = document.querySelector('#expenseForm, #stockForm, #bulkStockForm, #stockReportForm, #loanForm'); if(f && f.scrollIntoView){ try{ f.scrollIntoView({block:'center', behavior:'smooth'}); }catch(e){} } }, 80); } return; }
+  if(act==='toggle-form'){ var fm = el.getAttribute('data-form'); STATE.formOpen = (STATE.formOpen===fm) ? '' : fm; render(); if(STATE.formOpen){ setTimeout(function(){ var f = document.querySelector('#expenseForm, #stockForm, #bulkStockForm, #stockReportForm, #loanForm, #balMoveForm'); if(f && f.scrollIntoView){ try{ f.scrollIntoView({block:'center', behavior:'smooth'}); }catch(e){} } }, 80); } return; }
   if(act==='dash-more'){ STATE.dashMore = !STATE.dashMore; render(); return; }
   if(act==='acc-toggle'){
     STATE.pinMsg = '';
@@ -5501,7 +5639,7 @@ if(FIREBASE_OK){
           return;
         }
         STATE.session = {userId:user.uid, shopId:staffInfo.shopId, role:staffInfo.role, branchId:staffInfo.branchId||null};
-        STATE.data = {products:[],sales:[],stockPurchases:[],expenses:[],invoices:[],backupSavings:[],branches:[],staff:[],dayCloses:[],cashLoans:[]};
+        STATE.data = {products:[],sales:[],stockPurchases:[],expenses:[],invoices:[],backupSavings:[],branches:[],staff:[],dayCloses:[],cashLoans:[],balanceEntries:[]};
         var profSnap = await db.collection('shops').doc(staffInfo.shopId).get();
         STATE.shopProfile = profSnap.exists ? profSnap.data() : {shopName:'',ownerName:'',email:user.email,createdAt:new Date().toISOString()};
         if(STATE.shopProfile.colorPalette && STATE.shopProfile.colorPalette !== PALETTE){ applyPalette(STATE.shopProfile.colorPalette); }
