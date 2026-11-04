@@ -1327,9 +1327,11 @@ function expiryGroups(){
   });
   return g;
 }
+/* A number box that holds 0 / nothing is shown empty (with a hint), so typing "5" gives 5 and not "05". */
+function numVal(n){ return (n===0 || n===undefined || n===null || n==='' || isNaN(n)) ? '' : String(n); }
 function discountField(id, value){
   return '<label>Discount (ETB) <span class="field-note" style="display:inline;margin:0;">(optional)</span></label>'+
-    '<input type="number" name="discount" id="'+id+'" min="0" step="0.01" inputmode="decimal" value="'+(value||0)+'">';
+    '<input type="number" name="discount" id="'+id+'" min="0" step="0.01" inputmode="decimal" placeholder="0" value="'+numVal(value)+'">';
 }
 function discountsIn(arr){ return round2(arr.reduce(function(a,s){ return a+(s.discount||0); },0)); }
 
@@ -2166,10 +2168,10 @@ function renderBulkSaleForm(){
         '<div class="form-row"><div><label>Customer name</label><input type="text" id="bulkCustName" value="'+esc(d.customerName||'')+'" placeholder="Required"></div>'+
         '<div><label>Phone</label><input type="tel" id="bulkCustPhone" value="'+esc(d.customerPhone||'')+'" placeholder="Optional"></div></div>'+
         '<div class="form-row"><div><label>Due date</label><input type="date" id="bulkDue" value="'+esc(d.dueDate||'')+'" min="'+todayStr()+'"></div>'+
-        '<div><label>Paid now (ETB)</label><input type="number" id="bulkPaidNow" min="0" step="0.01" value="'+(d.paidNow||0)+'"></div></div>'+
+        '<div><label>Paid now (ETB)</label><input type="number" id="bulkPaidNow" min="0" step="0.01" inputmode="decimal" placeholder="0" value="'+numVal(d.paidNow)+'"></div></div>'+
         '<p class="field-note">Money paid now is shared across the items from the first one down, and goes straight into your Store Balance. The rest stays in Customer Credit.</p>'+
       '</div>' : '')+
-      '<label>Discount (ETB) <span class="field-note" style="display:inline;margin:0;">(optional, for the whole batch)</span></label><input type="number" id="bulkDiscount" min="0" step="0.01" inputmode="decimal" value="'+(d.discount||0)+'">'+
+      '<label>Discount (ETB) <span class="field-note" style="display:inline;margin:0;">(optional, for the whole batch)</span></label><input type="number" id="bulkDiscount" min="0" step="0.01" inputmode="decimal" placeholder="0" value="'+numVal(d.discount)+'">'+
       '<div id="bulkSaleTotals"><div class="card" style="margin-top:14px;background:var(--green-50);border-style:dashed;"><div class="list-item"><span>Total for this batch</span><b>'+fmtETB(net)+'</b></div>'+
         (disc>0 ? '<div class="list-item"><span>Discount</span><b style="color:var(--amber);">−'+fmtETB(disc)+'</b></div>' : '')+
         (isCredit ? '<div class="list-item"><span>Paid now</span><b>'+fmtETB(paid)+'</b></div><div class="list-item"><span>Balance on credit</span><b style="color:var(--red);">'+fmtETB(Math.max(0,net-paid))+'</b></div>' : '')+
@@ -2192,9 +2194,9 @@ function renderBulkSaleRow(item, idx){
   var noCost = !canManage();
   return '<div class="invoice-item-row bulk-sale-row'+(noCost?' no-cost':'')+'">'+
     '<input type="text" id="bsName_'+idx+'" placeholder="Product name" value="'+esc(item.name||'')+'" data-bulksale-field="name" data-idx="'+idx+'">'+
-    '<input type="number" id="bsQty_'+idx+'" min="0" step="1" placeholder="Qty" value="'+qty+'" data-bulksale-field="qty" data-idx="'+idx+'">'+
-    '<input type="number" id="bsCost_'+idx+'" min="0" step="0.01" placeholder="Cost" value="'+(item.costPrice||0)+'" data-bulksale-field="costPrice" data-idx="'+idx+'"'+(noCost?' style="display:none;"':'')+'>'+
-    '<input type="number" id="bsSell_'+idx+'" min="0" step="0.01" placeholder="Sell price" value="'+sell+'" data-bulksale-field="sellingPrice" data-idx="'+idx+'">'+
+    '<input type="number" id="bsQty_'+idx+'" min="0" step="1" placeholder="Qty" value="'+numVal(qty)+'" data-bulksale-field="qty" data-idx="'+idx+'">'+
+    '<input type="number" id="bsCost_'+idx+'" min="0" step="0.01" placeholder="Cost" value="'+numVal(item.costPrice)+'" data-bulksale-field="costPrice" data-idx="'+idx+'"'+(noCost?' style="display:none;"':'')+'>'+
+    '<input type="number" id="bsSell_'+idx+'" min="0" step="0.01" placeholder="Sell price" value="'+numVal(sell)+'" data-bulksale-field="sellingPrice" data-idx="'+idx+'">'+
     '<div class="ln-total" id="lnTotal_'+idx+'">'+fmtETB(total)+'</div>'+
     '<button type="button" class="remove-line" data-act="bulk-sale-remove-row" data-idx="'+idx+'">×</button>'+
   '</div>';
@@ -2213,7 +2215,7 @@ function renderPaymentFields(){
         '<div class="form-row"><div><label>Customer name</label><input type="text" name="customerName" id="qsCustName" placeholder="Required"></div>'+
         '<div><label>Phone</label><input type="tel" name="customerPhone" placeholder="Optional"></div></div>'+
         '<div class="form-row"><div><label>Due date</label><input type="date" name="dueDate" id="qsDue" min="'+todayStr()+'"></div>'+
-        '<div><label>Paid now (ETB)</label><input type="number" name="paidNow" id="qsPaidNow" min="0" step="0.01" value="0"></div></div>'+
+        '<div><label>Paid now (ETB)</label><input type="number" name="paidNow" id="qsPaidNow" min="0" step="0.01" inputmode="decimal" placeholder="0" value=""></div></div>'+
         '<p class="field-note">Money paid now goes straight into your Store Balance. The rest stays in Customer Credit until the customer pays.</p>'+
       '</div>' : '');
 }
@@ -2834,8 +2836,8 @@ function renderInvoiceItemRow(item, idx){
   var total = round2(qty*price);
   return '<div class="invoice-item-row">'+
     '<input type="text" id="invItemName_'+idx+'" placeholder="Item / product name" value="'+esc(item.name||'')+'" data-inv-field="name" data-idx="'+idx+'">'+
-    '<input type="number" id="invItemQty_'+idx+'" min="0" step="1" placeholder="Qty" value="'+qty+'" data-inv-field="qty" data-idx="'+idx+'">'+
-    '<input type="number" id="invItemPrice_'+idx+'" min="0" step="0.01" placeholder="Unit price" value="'+price+'" data-inv-field="unitPrice" data-idx="'+idx+'">'+
+    '<input type="number" id="invItemQty_'+idx+'" min="0" step="1" placeholder="Qty" value="'+numVal(qty)+'" data-inv-field="qty" data-idx="'+idx+'">'+
+    '<input type="number" id="invItemPrice_'+idx+'" min="0" step="0.01" placeholder="Unit price" value="'+numVal(price)+'" data-inv-field="unitPrice" data-idx="'+idx+'">'+
     '<div class="ln-total" id="lnTotal_'+idx+'">'+fmtETB(total)+'</div>'+
     '<button type="button" class="remove-line" data-act="inv-remove-item" data-idx="'+idx+'">×</button>'+
   '</div>';
@@ -2860,7 +2862,7 @@ function renderInvoice(){
     '<h3 style="margin:18px 0 8px;">Items</h3>'+
     '<div class="invoice-items">'+ d.items.map(renderInvoiceItemRow).join('') +'</div>'+
     '<button type="button" class="btn btn-outline btn-sm" data-act="inv-add-item">'+uiIcon('plus','icon-sm')+' Add line</button>'+
-    '<label>Discount (ETB) <span class="field-note" style="display:inline;margin:0;">(optional)</span></label><input type="number" id="invDiscount" min="0" step="0.01" inputmode="decimal" value="'+(d.discount||0)+'">'+
+    '<label>Discount (ETB) <span class="field-note" style="display:inline;margin:0;">(optional)</span></label><input type="number" id="invDiscount" min="0" step="0.01" inputmode="decimal" placeholder="0" value="'+numVal(d.discount)+'">'+
     '<div id="invTotals"><div class="card" style="margin-top:14px;background:var(--green-50);border-style:dashed;">'+
       (invDisc>0 ? '<div class="list-item"><span>Subtotal</span><b>'+fmtETB(subtotal)+'</b></div><div class="list-item"><span>Discount</span><b style="color:var(--amber);">−'+fmtETB(invDisc)+'</b></div>' : '')+
       '<div style="display:flex;justify-content:space-between;align-items:center;"><span style="font-weight:700;">Grand total</span><span class="stat-value" style="font-size:18px;">'+fmtETB(grandTotal)+'</span></div>'+
@@ -3457,8 +3459,8 @@ function renderBulkStockRow(item, idx){
   var total = round2(qty*cost);
   return '<div class="invoice-item-row">'+
     '<input type="text" id="bulkItemName_'+idx+'" placeholder="Product name" value="'+esc(item.name||'')+'" data-bulk-field="name" data-idx="'+idx+'">'+
-    '<input type="number" id="bulkItemQty_'+idx+'" min="0" step="1" placeholder="Qty" value="'+qty+'" data-bulk-field="qty" data-idx="'+idx+'">'+
-    '<input type="number" id="bulkItemCost_'+idx+'" min="0" step="0.01" placeholder="Unit cost" value="'+cost+'" data-bulk-field="unitCost" data-idx="'+idx+'">'+
+    '<input type="number" id="bulkItemQty_'+idx+'" min="0" step="1" placeholder="Qty" value="'+numVal(qty)+'" data-bulk-field="qty" data-idx="'+idx+'">'+
+    '<input type="number" id="bulkItemCost_'+idx+'" min="0" step="0.01" placeholder="Unit cost" value="'+numVal(cost)+'" data-bulk-field="unitCost" data-idx="'+idx+'">'+
     '<div class="ln-total" id="lnTotal_'+idx+'">'+fmtETB(total)+'</div>'+
     '<button type="button" class="remove-line" data-act="bulk-remove-row" data-idx="'+idx+'">×</button>'+
   '</div>';
