@@ -275,6 +275,7 @@ tbody tr:hover{background:var(--green-50);}
 @media(max-width:640px){
   .invoice-item-row{grid-template-columns:1fr 1fr;grid-template-areas:"name name" "qty cost" "total remove";row-gap:6px;padding:10px;}
   .invoice-item-row input:nth-child(1){grid-area:name;}
+  .invoice-item-row .ln-name-wrap{grid-area:name;}
   .invoice-item-row input:nth-child(2){grid-area:qty;}
   .invoice-item-row input:nth-child(3){grid-area:cost;}
   .invoice-item-row .ln-total{grid-area:total;text-align:left;}
@@ -481,6 +482,13 @@ select.hero-select:focus{box-shadow:0 0 0 3px rgba(255,255,255,.35);}
 .goal-mini{background:var(--paper);border:1px solid var(--border);border-radius:16px;padding:14px 16px;box-shadow:var(--shadow);margin-bottom:14px;}
 .goal-mini-top{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:4px 12px;font-size:13px;font-weight:700;}
 .goal-mini-top b{color:var(--gold-dark);font-size:17px;}
+.ln-name-wrap{min-width:0;}
+.sug-list:empty{display:none;}
+.sug-list{margin-top:6px;border:1px solid var(--gold);border-radius:10px;background:var(--paper);overflow:hidden;animation:fadeUp .18s ease both;}
+.sug-head{padding:6px 12px;font-size:10.5px;font-weight:800;letter-spacing:.05em;text-transform:uppercase;color:var(--gold-dark);background:var(--gold-light);}
+.sug-item{display:flex;justify-content:space-between;align-items:center;gap:10px;width:100%;padding:11px 12px;border:0;border-bottom:1px solid var(--border);background:none;text-align:left;font:inherit;cursor:pointer;color:var(--ink);}
+.sug-item:last-child{border-bottom:0;} .sug-item:hover,.sug-item:active{background:var(--green-50);}
+.sug-name{font-weight:700;font-size:13.5px;min-width:0;overflow-wrap:anywhere;} .sug-meta{font-size:11.5px;color:var(--ink-soft);white-space:nowrap;}
 .add-toggle{margin-bottom:14px;min-height:48px;font-size:14.5px;}
 .btn-pair{display:flex;gap:10px;} .btn-pair .btn{flex:1;min-width:0;padding-left:8px;padding-right:8px;}
 
@@ -670,7 +678,7 @@ var PHRASES = {
   "Credit sales":"የዱቤ ሽያጮች","Settled":"ተከፍሏል","Due soon":"በቅርቡ ይከፈላል","Open":"ክፍት","Collected in cash":"በጥሬ ገንዘብ የተሰበሰበ","Telebirr / Bank":"ቴሌብር / ባንክ",
   "Customer credit":"የደንበኛ ዱቤ","Cash & Collections":"ገንዘብ እና ስብሰባ","Performance":"አፈጻጸም","Targets":"ግቦች","Records":"መዝገቦች","A4 page":"A4 ወረቀት","80mm receipt":"80mm ደረሰኝ","58mm receipt":"58mm ደረሰኝ",
   "Pay full balance":"ሙሉ ቀሪውን ክፈል","Sales &amp; Profit Trend":"የሽያጭ እና ትርፍ አዝማሚያ","Users &amp; Roles":"ተጠቃሚዎች እና ሚናዎች","Paid by":"የተከፈለው በ","Receipt":"ደረሰኝ","Thank you! Come again.":"እናመሰግናለን! እንደገና ይምጡ።",
-  "Average sale":"አማካይ ሽያጭ","Items sold":"የተሸጡ እቃዎች","Cancel":"ተው","Store Balance":"የሱቅ ሒሳብ","Taken by owner":"ባለቤቱ የወሰደው","Capital added":"የተጨመረ ካፒታል","Match the Store Balance to your real money":"የሱቅ ሒሳቡን ከእውነተኛ ገንዘብህ ጋር አመሳክር","Cash in hand (ETB)":"በእጅ ያለ ጥሬ ገንዘብ (ETB)","Store Balance in the app":"በ app ላይ ያለ የሱቅ ሒሳብ","You really have":"በእውነት ያለህ","Adjust Store Balance":"የሱቅ ሒሳብ አስተካክል","Owner withdrawal / capital added":"ለራሴ የወሰድኩት / ካፒታል ጨመርኩ","Owner withdrawal":"ለራሴ የወሰድኩት","Balance adjustment":"የሒሳብ ማስተካከያ","Balance entries":"የሒሳብ ግቤቶች","Enter what you counted":"የቆጠርከውን አስገባ","Matches — no adjustment needed":"ተመሳሳይ ነው — ማስተካከያ አያስፈልግም","Adjust balance":"ሒሳቡን አስተካክል","Cash Loans":"የሱቅ ብድር","Cash lent out":"የተበደረ ጥሬ ገንዘብ","Borrowers":"ተበዳሪዎች","Repaid this month":"በዚህ ወር የተመለሰ","Record cash loan":"የካሽ ብድር መዝግብ","Borrower name":"የተበዳሪ ስም","Amount lent (ETB)":"የተሰጠ መጠን (ETB)","Date taken":"የተወሰደበት ቀን","Expected repayment":"የሚመለስበት ቀን","Save loan":"ብድር አስቀምጥ","Repay":"ክፍያ መልስ","History":"ታሪክ","Record repayment":"ክፍያ መዝግብ","Repaid":"የተመለሰ","Loan":"ብድር","All loans":"ሁሉም ብድሮች","Cash loans out":"ያለ የካሽ ብድር","Date received":"የተቀበለበት ቀን","Paid by":"የተከፈለው በ","Repayments":"ክፍያዎች","PDF report":"የ PDF ሪፖርት","Stock purchase report":"የስቶክ ግዢ ሪፖርት","Download PDF":"PDF አውርድ","Purchases found":"የተገኙ ግዢዎች","Period":"ጊዜ","Daily":"ዕለታዊ","Weekly":"ሳምንታዊ","Monthly":"ወርሃዊ","Yearly":"ዓመታዊ","Custom":"የራስዎ ቀናት","Any day in the week":"በሳምንቱ ውስጥ ማንኛውም ቀን","Any day in the month":"በወሩ ውስጥ ማንኛውም ቀን","Any day in the year":"በዓመቱ ውስጥ ማንኛውም ቀን","Lock":"ቆልፍ","Lock now":"አሁን ቆልፍ","Screen locked":"ማያ ተቆልፏል","Enter your 4-digit PIN":"4 አሃዝ PIN ያስገቡ","Unlock with Password":"በይለፍ ቃል ክፈት","Use PIN instead":"በ PIN ክፈት","Enter your account password":"የመለያዎን የይለፍ ቃል ያስገቡ","Unlock":"ክፈት","Wrong PIN":"የተሳሳተ PIN","Screen lock (PIN)":"የማያ መቆለፊያ (PIN)","Screen lock":"የማያ መቆለፊያ","Set PIN":"PIN አስቀምጥ","Change PIN":"PIN ቀይር","Remove PIN":"PIN አስወግድ","Log out":"ውጣ","Full backup":"ሙሉ መጠባበቂያ","Download Full Backup (.json)":"ሙሉ መጠባበቂያ አውርድ (.json)","Restore from Backup (.json)":"ከመጠባበቂያ መልስ (.json)","Shortage":"ጉድለት","Overage":"ብልጫ","Balanced":"ሚዛን ተመጣጥኗል","Cash received":"የተቀበለ ጥሬ ገንዘብ","Count the cash drawer":"የገንዘብ መሳቢያ ቆጠራ","Opening float":"የመጀመሪያ ገንዘብ","Expected cash in drawer":"በመሳቢያ መኖር ያለበት ገንዘብ","Cash counted in the drawer (ETB)":"በመሳቢያ የተቆጠረ ገንዘብ (ETB)","Save close":"መዝጊያ አስቀምጥ","Update close":"መዝጊያ አዘምን","Print Z-Report":"Z-Report አትም","Previous closings":"ያለፉ መዝጊያዎች","Enter the counted cash":"የተቆጠረውን ገንዘብ ያስገቡ","Remind":"አስታውስ","Send reminder":"ማስታወሻ ላክ","Telegram":"ቴሌግራም","Sale recorded":"ሽያጭ ተመዝግቧል","Print receipt":"ደረሰኝ አትም","Done":"ጨርስ","Show receipt after saving":"ከመዘገብ በኋላ ደረሰኝ አሳይ","Receipt":"ደረሰኝ","Time":"ሰዓት","Paid now":"አሁን የተከፈለ","BALANCE DUE":"ቀሪ ዕዳ","Expiry date":"የማብቂያ ቀን","Expiry":"ማብቂያ","Expired":"ጊዜው አልፏል","Already expired":"ጊዜያቸው አልፏል","Expiring within 30 days":"በ30 ቀናት ውስጥ የሚያልቁ","Expiring within 60 days":"በ60 ቀናት ውስጥ የሚያልቁ","sell or discount them first":"በቅድሚያ ይሽጡ ወይም ቅናሽ ያድርጉ","Discount (ETB)":"ቅናሽ (ETB)","Discount":"ቅናሽ","Subtotal":"ንዑስ ድምር","Discounts given":"የተሰጡ ቅናሾች","Price reductions in this period":"በዚህ ጊዜ የተሰጡ ቅናሾች","Total for this batch":"የጅምላው ጠቅላላ","Close":"ዝጋ","Add expense":"ወጪ ጨምር","Stock bought this month":"በዚህ ወር የተገዛ ስቶክ","Expenses this month":"የዚህ ወር ወጪ","Entries":"ግቤቶች","Sales made":"የተደረጉ ሽያጮች",
+  "Average sale":"አማካይ ሽያጭ","Items sold":"የተሸጡ እቃዎች","Cancel":"ተው","Similar products in stock — tap to use":"በክምችት ያሉ ተመሳሳይ ምርቶች — ለመጠቀም ንካ","Store Balance":"የሱቅ ሒሳብ","Taken by owner":"ባለቤቱ የወሰደው","Capital added":"የተጨመረ ካፒታል","Match the Store Balance to your real money":"የሱቅ ሒሳቡን ከእውነተኛ ገንዘብህ ጋር አመሳክር","Cash in hand (ETB)":"በእጅ ያለ ጥሬ ገንዘብ (ETB)","Store Balance in the app":"በ app ላይ ያለ የሱቅ ሒሳብ","You really have":"በእውነት ያለህ","Adjust Store Balance":"የሱቅ ሒሳብ አስተካክል","Owner withdrawal / capital added":"ለራሴ የወሰድኩት / ካፒታል ጨመርኩ","Owner withdrawal":"ለራሴ የወሰድኩት","Balance adjustment":"የሒሳብ ማስተካከያ","Balance entries":"የሒሳብ ግቤቶች","Enter what you counted":"የቆጠርከውን አስገባ","Matches — no adjustment needed":"ተመሳሳይ ነው — ማስተካከያ አያስፈልግም","Adjust balance":"ሒሳቡን አስተካክል","Cash Loans":"የሱቅ ብድር","Cash lent out":"የተበደረ ጥሬ ገንዘብ","Borrowers":"ተበዳሪዎች","Repaid this month":"በዚህ ወር የተመለሰ","Record cash loan":"የካሽ ብድር መዝግብ","Borrower name":"የተበዳሪ ስም","Amount lent (ETB)":"የተሰጠ መጠን (ETB)","Date taken":"የተወሰደበት ቀን","Expected repayment":"የሚመለስበት ቀን","Save loan":"ብድር አስቀምጥ","Repay":"ክፍያ መልስ","History":"ታሪክ","Record repayment":"ክፍያ መዝግብ","Repaid":"የተመለሰ","Loan":"ብድር","All loans":"ሁሉም ብድሮች","Cash loans out":"ያለ የካሽ ብድር","Date received":"የተቀበለበት ቀን","Paid by":"የተከፈለው በ","Repayments":"ክፍያዎች","PDF report":"የ PDF ሪፖርት","Stock purchase report":"የስቶክ ግዢ ሪፖርት","Download PDF":"PDF አውርድ","Purchases found":"የተገኙ ግዢዎች","Period":"ጊዜ","Daily":"ዕለታዊ","Weekly":"ሳምንታዊ","Monthly":"ወርሃዊ","Yearly":"ዓመታዊ","Custom":"የራስዎ ቀናት","Any day in the week":"በሳምንቱ ውስጥ ማንኛውም ቀን","Any day in the month":"በወሩ ውስጥ ማንኛውም ቀን","Any day in the year":"በዓመቱ ውስጥ ማንኛውም ቀን","Lock":"ቆልፍ","Lock now":"አሁን ቆልፍ","Screen locked":"ማያ ተቆልፏል","Enter your 4-digit PIN":"4 አሃዝ PIN ያስገቡ","Unlock with Password":"በይለፍ ቃል ክፈት","Use PIN instead":"በ PIN ክፈት","Enter your account password":"የመለያዎን የይለፍ ቃል ያስገቡ","Unlock":"ክፈት","Wrong PIN":"የተሳሳተ PIN","Screen lock (PIN)":"የማያ መቆለፊያ (PIN)","Screen lock":"የማያ መቆለፊያ","Set PIN":"PIN አስቀምጥ","Change PIN":"PIN ቀይር","Remove PIN":"PIN አስወግድ","Log out":"ውጣ","Full backup":"ሙሉ መጠባበቂያ","Download Full Backup (.json)":"ሙሉ መጠባበቂያ አውርድ (.json)","Restore from Backup (.json)":"ከመጠባበቂያ መልስ (.json)","Shortage":"ጉድለት","Overage":"ብልጫ","Balanced":"ሚዛን ተመጣጥኗል","Cash received":"የተቀበለ ጥሬ ገንዘብ","Count the cash drawer":"የገንዘብ መሳቢያ ቆጠራ","Opening float":"የመጀመሪያ ገንዘብ","Expected cash in drawer":"በመሳቢያ መኖር ያለበት ገንዘብ","Cash counted in the drawer (ETB)":"በመሳቢያ የተቆጠረ ገንዘብ (ETB)","Save close":"መዝጊያ አስቀምጥ","Update close":"መዝጊያ አዘምን","Print Z-Report":"Z-Report አትም","Previous closings":"ያለፉ መዝጊያዎች","Enter the counted cash":"የተቆጠረውን ገንዘብ ያስገቡ","Remind":"አስታውስ","Send reminder":"ማስታወሻ ላክ","Telegram":"ቴሌግራም","Sale recorded":"ሽያጭ ተመዝግቧል","Print receipt":"ደረሰኝ አትም","Done":"ጨርስ","Show receipt after saving":"ከመዘገብ በኋላ ደረሰኝ አሳይ","Receipt":"ደረሰኝ","Time":"ሰዓት","Paid now":"አሁን የተከፈለ","BALANCE DUE":"ቀሪ ዕዳ","Expiry date":"የማብቂያ ቀን","Expiry":"ማብቂያ","Expired":"ጊዜው አልፏል","Already expired":"ጊዜያቸው አልፏል","Expiring within 30 days":"በ30 ቀናት ውስጥ የሚያልቁ","Expiring within 60 days":"በ60 ቀናት ውስጥ የሚያልቁ","sell or discount them first":"በቅድሚያ ይሽጡ ወይም ቅናሽ ያድርጉ","Discount (ETB)":"ቅናሽ (ETB)","Discount":"ቅናሽ","Subtotal":"ንዑስ ድምር","Discounts given":"የተሰጡ ቅናሾች","Price reductions in this period":"በዚህ ጊዜ የተሰጡ ቅናሾች","Total for this batch":"የጅምላው ጠቅላላ","Close":"ዝጋ","Add expense":"ወጪ ጨምር","Stock bought this month":"በዚህ ወር የተገዛ ስቶክ","Expenses this month":"የዚህ ወር ወጪ","Entries":"ግቤቶች","Sales made":"የተደረጉ ሽያጮች",
   "Collected this month":"በዚህ ወር የተሰበሰበ","Sales today":"የዛሬ ሽያጭ","Sales this week":"የዚህ ሳምንት ሽያጭ","Sales this month":"የዚህ ወር ሽያጭ","Sales this year":"የዚህ ዓመት ሽያጭ","Profit":"ትርፍ","Cash balance":"የሱቅ ገንዘብ",
   "New sale":"አዲስ ሽያጭ","Stock in":"ስቶክ ግቤት","Expense":"ወጪ","Money received":"የተሰበሰበ ገንዘብ","Customers owe you":"ደንበኞች ያለባቸው","More details":"ተጨማሪ ዝርዝሮች",
   "Margins, collections, records and tips":"ትርፍ መጠን፣ ስብሰባ፣ መዝገቦች እና ምክሮች","View":"ይመልከቱ","App":"መተግበሪያ","Your profile and sign out":"መገለጫዎ እና መውጫ","Change your password":"የይለፍ ቃልዎን ይቀይሩ","Address and phone on receipts":"በደረሰኝ ላይ የሚታይ አድራሻና ስልክ",
@@ -2188,12 +2196,61 @@ function renderBulkSaleForm(){
   '</div>';
 }
 
+/* ---- "similar products in stock" suggestions while typing a product name ---- */
+function normName(s){ return String(s||'').toLowerCase().replace(/[^a-z0-9\u1200-\u139f]+/g,''); }
+function editDistance(a,b){
+  var m=a.length, n=b.length; if(!m) return n; if(!n) return m;
+  var prev=[], cur=[], i, j;
+  for(j=0;j<=n;j++) prev[j]=j;
+  for(i=1;i<=m;i++){
+    cur[0]=i;
+    for(j=1;j<=n;j++) cur[j] = Math.min(prev[j]+1, cur[j-1]+1, prev[j-1]+(a.charAt(i-1)===b.charAt(j-1)?0:1));
+    prev = cur.slice();
+  }
+  return prev[n];
+}
+function isSubsequence(q, n){ var i=0; for(var k=0;k<n.length && i<q.length;k++){ if(n.charAt(k)===q.charAt(i)) i++; } return i===q.length; }
+/* Products that are really in stock (more than 0) whose name is close to what was typed — best first. */
+function similarProducts(query, limit){
+  var q = normName(query);
+  if(q.length<1) return [];
+  var out = [];
+  STATE.data.products.forEach(function(p){
+    if((p.currentStock||0) <= 0) return;                 /* only things you actually have */
+    var n = normName(p.name); if(!n) return;
+    var tokens = String(p.name||'').toLowerCase().split(/[^a-z0-9\u1200-\u139f]+/).filter(Boolean);
+    var score = 0;
+    if(n===q) score = 100;
+    else if(n.indexOf(q)===0) score = 85;
+    else if(tokens.some(function(t){ return t.indexOf(q)===0; })) score = 70;
+    else if(n.indexOf(q)>=0) score = 60;
+    else if(q.length>=3 && tokens.some(function(t){ return t.length>=3 && editDistance(q, t.slice(0, Math.max(q.length, 3)))<=1; })) score = 45;   /* a small typing slip */
+    else if(q.length>=3 && editDistance(q, n.slice(0,q.length))<=1) score = 42;
+    else if(q.length>=2 && isSubsequence(q, n)) score = 25;
+    if(score) out.push({p:p, score:score});
+  });
+  out.sort(function(a,b){ return b.score-a.score || String(a.p.name).localeCompare(String(b.p.name)); });
+  return out.slice(0, limit||5).map(function(x){ return x.p; });
+}
+function bulkSaleSuggestHtml(item, idx){
+  var list = similarProducts(item.name, 5);
+  var typed = normName(item.name);
+  /* once the product is already filled in (same name, price present) there is nothing left to suggest */
+  list = list.filter(function(p){ return !(normName(p.name)===typed && (item.sellingPrice||0)>0); });
+  if(!list.length) return '';
+  return '<div class="sug-head">Similar products in stock — tap to use</div>'+list.map(function(p){
+    return '<button type="button" class="sug-item" data-act="bs-pick-sug" data-idx="'+idx+'" data-id="'+esc(p.id)+'">'+
+      '<span class="sug-name">'+esc(p.name)+'</span><span class="sug-meta">stock: '+esc(String(p.currentStock))+' · '+fmtETB(p.sellingPrice||0)+'</span></button>';
+  }).join('');
+}
+
 function renderBulkSaleRow(item, idx){
   var qty = item.qty||0, sell = item.sellingPrice||0;
   var total = round2(qty*sell);
   var noCost = !canManage();
   return '<div class="invoice-item-row bulk-sale-row'+(noCost?' no-cost':'')+'">'+
-    '<input type="text" id="bsName_'+idx+'" placeholder="Product name" value="'+esc(item.name||'')+'" data-bulksale-field="name" data-idx="'+idx+'">'+
+    '<div class="ln-name-wrap"><input type="text" id="bsName_'+idx+'" placeholder="Product name" value="'+esc(item.name||'')+'" data-bulksale-field="name" data-idx="'+idx+'" autocomplete="off">'+
+      '<div class="sug-list" id="bsSug_'+idx+'">'+bulkSaleSuggestHtml(item, idx)+'</div></div>'+
     '<input type="number" id="bsQty_'+idx+'" min="0" step="1" placeholder="Qty" value="'+numVal(qty)+'" data-bulksale-field="qty" data-idx="'+idx+'">'+
     '<input type="number" id="bsCost_'+idx+'" min="0" step="0.01" placeholder="Cost" value="'+numVal(item.costPrice)+'" data-bulksale-field="costPrice" data-idx="'+idx+'"'+(noCost?' style="display:none;"':'')+'>'+
     '<input type="number" id="bsSell_'+idx+'" min="0" step="0.01" placeholder="Sell price" value="'+numVal(sell)+'" data-bulksale-field="sellingPrice" data-idx="'+idx+'">'+
@@ -4343,7 +4400,7 @@ function bindEvents(){
       var idx = parseInt(inp.getAttribute('data-idx'),10);
       var field = inp.getAttribute('data-bulksale-field');
       STATE.bulkSaleDraft.rows[idx][field] = (field==='name') ? inp.value : (parseFloat(inp.value)||0);
-      refreshRegions(['lnTotal_'+idx, 'bulkSaleTotals', 'bulkTxWrap']);
+      refreshRegions(['lnTotal_'+idx, 'bulkSaleTotals', 'bulkTxWrap', 'bsSug_'+idx]);
     });
   });
 
@@ -4695,6 +4752,17 @@ function handleAction(act, el, ev){
       details: dl ? ['The loan is removed from the register'+((dl.payments||[]).length?(' together with its '+dl.payments.length+' repayment'+(dl.payments.length>1?'s':'')):'')+'.',
         'Your Store Balance goes '+(loanBalance(dl)>=0?'up':'down')+' by '+fmtETB(Math.abs(round2((dl.amount||0)-(dl.repaid||0))))+' (the part that was counted as lent out and not yet repaid).'] : []
     }).then(function(ok){ if(ok) shopRef().collection('cashLoans').doc(dlId).delete().then(function(){ toast('Loan deleted.','success'); }).catch(showActionError); });
+    return;
+  }
+  if(act==='bs-pick-sug'){
+    var sIdx = parseInt(el.getAttribute('data-idx'),10), sp = findProduct(el.getAttribute('data-id'));
+    var row = STATE.bulkSaleDraft.rows[sIdx];
+    if(row && sp){
+      row.name = sp.name; row.sellingPrice = sp.sellingPrice||0; row.costPrice = sp.costPrice||0;
+      if(!(row.qty>0)) row.qty = 1;
+      render();
+      setTimeout(function(){ var q = document.getElementById('bsQty_'+sIdx); if(q){ q.focus(); try{ q.select(); }catch(e){} } }, 30);   /* straight on to the quantity */
+    }
     return;
   }
   if(act==='backup-download'){ doBackupDownload(); return; }
